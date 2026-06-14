@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+pymongo
+PyYAML
+playwright
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+huggingface-hub
+faiss-cpu

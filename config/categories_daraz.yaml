@@ -1,0 +1,23 @@
+categories:
+  electronics:
+    mobiles: "https://www.daraz.pk/catalog/?q=mobile"
+    laptops: "https://www.daraz.pk/catalog/?q=laptop"
+    tablets: "https://www.daraz.pk/catalog/?q=tablet"
+    headphones: "https://www.daraz.pk/catalog/?q=headphones"
+    smart_watches: "https://www.daraz.pk/catalog/?q=smart%20watch"
+    televisions: "https://www.daraz.pk/catalog/?q=tv"
+  appliances:
+    ac: "https://www.daraz.pk/catalog/?q=ac"
+    refrigerators: "https://www.daraz.pk/catalog/?q=refrigerator"
+    washing_machines: "https://www.daraz.pk/catalog/?q=washing%20machine"
+    microwave_ovens: "https://www.daraz.pk/catalog/?q=microwave%20oven"
+  home:
+    furniture: "https://www.daraz.pk/catalog/?q=furniture"
+    kitchen_items: "https://www.daraz.pk/catalog/?q=kitchen"
+  fashion:
+    mens_shoes: "https://www.daraz.pk/catalog/?q=men%20shoes"
+    womens_shoes: "https://www.daraz.pk/catalog/?q=women%20shoes"
+  beauty:
+    skincare: "https://www.daraz.pk/catalog/?q=skincare"
+  sports:
+    sports_items: "https://www.daraz.pk/catalog/?q=sports"

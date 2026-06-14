@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shopping Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="search-panel" aria-labelledby="page-title">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">SA</div>
+          <div>
+            <h1 id="page-title">Shopping Assistant</h1>
+            <p>Daraz product discovery with category routing, vector search, and price-aware ranking.</p>
+          </div>
+        </div>
+
+        <form id="search-form" class="search-form">
+          <label for="query">Product query</label>
+          <div class="search-row">
+            <input
+              id="query"
+              name="query"
+              type="search"
+              placeholder="Example: laptop at price 25000"
+              autocomplete="off"
+              required
+            />
+            <button id="search-button" type="submit">
+              <span>Find Products</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="examples" aria-label="Example searches">
+          <button type="button" data-query="laptop at price 25000">Laptop at 25000</button>
+          <button type="button" data-query="mobile under 50000">Mobile under 50000</button>
+          <button type="button" data-query="iPad under 100000">iPad under 100000</button>
+          <button type="button" data-query="AC above 80000">AC above 80000</button>
+        </div>
+      </section>
+
+      <section class="status-panel" aria-live="polite">
+        <div id="status" class="status idle">
+          <span class="status-dot"></span>
+          <span>Ready to search supported product categories.</span>
+        </div>
+      </section>
+
+      <section id="results" class="results" aria-label="Search results"></section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
